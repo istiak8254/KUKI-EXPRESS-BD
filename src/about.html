@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Section</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- google font style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <!-- font Awesome -->
+    <script src="https://kit.fontawesome.com/e657bf9694.js" crossorigin="anonymous"></script>
+    <!-- DaisyUi CDN Link -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .font-name {
+            font-family: "Inter", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="font-name nav">
+    <header>
+        <!-- Navbar section style -->
+        <div class="navbar bg-base-100 shadow-sm mt-8 lg:px-40">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    </div>
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        <li><a>Home</a></li>
+                        <li><a>Contact</a></li>
+                        <li><a>About</a></li>
+                        <li><a>Sign Up</a></li>
+                    </ul>
+                </div>
+                <a class="font-bold text-2xl">KUKI EXPRESS</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 gap-5">
+                    <li><a>Home</a></li>
+                    <li><a>Contact</a></li>
+                    <li class="border-b"><a>About</a></li>
+                    <li><a>Sign Up</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end gap-6 ">
+                <input type="text" class="px-4 py-1 border-none bg-gray-100 rounded-md"
+                    placeholder="What are you looking for?">
+                <div><i class="fa-regular fa-heart"></i></div>
+                <div><i class="fa-solid fa-cart-shopping"></i></div>
+                <div><i class="fa-regular fa-user"></i></div>
+            </div>
+        </div>
+        <!-- First Section -->
+        <div class="hero my-12  flex-1">
+            <div class="hero-content flex-col lg:flex-row-reverse">
+                <img src="image/banner.png" class=" rounded-lg shadow-2xl" />
+                <div class="flex-1">
+                    <h1 class="text-5xl font-bold mb-8 text-teal-400">Our Story</h1>
+                    <p class="">Launced in 2015, Kuki Express is South Asia’s premier online shopping makterplace with an
+                        active presense in Bangladesh. Supported by wide range of tailored marketing, data and service
+                        solutions, Exclusive has 10,500 sallers and 300 brands and serves 3 millioons customers across
+                        the region. </p> <br>
+                    <p>Exclusive has more than 1 Million products to offer, growing at a very fast. Exclusive offers a
+                        diverse assotment in categories ranging from consumer.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+         <!-- Second Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-5 px-7 lg:px-54 my-24">
+            <div class="border flex flex-col items-center p-4">
+                <img src="icon/icon-1.png" alt="">
+                <h1 class="text-3xl font-bold my-4">10.5k </h1>
+                <p>Sallers active our site</p>
+            </div>
+            <div class="border flex flex-col items-center p-4 bg-red-700">
+                <img src="icon/icon-2.png" alt="">
+                <h1 class="text-3xl font-bold text-white my-4">33k </h1>
+                <p class="text-white">Mopnthly Produduct Sale</p>
+            </div>
+            <div class="border flex flex-col items-center p-4">
+                <img src="icon/icon-3.png" alt="">
+                <h1 class="text-3xl font-bold my-4">45.5k</h1>
+                <p>Customer active in our site</p>
+            </div>
+            <div class="border flex flex-col items-center p-4">
+                <img src="icon/icon-4.png" alt="">
+                <h1 class="text-3xl font-bold my-4">25k</h1>
+                <p>Anual gross sale in our site</p>
+            </div>
+        </div>
+        <!-- Third Section -->
+        <div class="carousel carousel-center carousel-vertical lg:carousel-horizontal rounded-lg lg:gap-5 my-24 items-center justify-center pro">
+            <div class="carousel-item flex-col border rounded-lg">
+                <img class="rounded-lg" src="img/istiak.jpg" alt="" />
+                <div class="bg-black p-7">
+                    <h1 class="text-white text-3xl font-bold mb-4">Istiak Ahmed</h1>
+                    <p class="text-white">Founder & Chairman</p>
+                    <div class="flex gap-5 mt-4">
+                        <img src="img/Twiter.png" alt="">
+                        <img src="img/Instragram.png" alt="">
+                        <img src="img/Linkedin.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item flex-col border rounded-lg">
+                <img class="rounded-lg" src="img/Milon.jpg" alt="" />
+                <div class="bg-black p-7">
+                    <h1 class="text-white text-3xl font-bold mb-4">Milon Hossain</h1>
+                    <p class="text-white">Founder & Chairman</p>
+                    <div class="flex gap-5 mt-4">
+                        <img src="img/Twiter.png" alt="">
+                        <img src="img/Instragram.png" alt="">
+                        <img src="img/Linkedin.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item flex-col border rounded-lg">
+                <img class="rounded-lg" src="img/shojib.jpg" alt="" />
+                <div class="bg-black p-7">
+                    <h1 class="text-white text-3xl font-bold mb-4">Shojib Islam</h1>
+                    <p class="text-white">Founder & Chairman</p>
+                    <div class="flex gap-5 mt-4">
+                        <img src="img/Twiter.png" alt="">
+                        <img src="img/Instragram.png" alt="">
+                        <img src="img/Linkedin.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item flex-col border rounded-lg">
+                <img class="rounded-lg" src="img/Parvez.jpg" alt="" />
+                <div class="bg-black p-7">
+                    <h1 class="text-white text-3xl font-bold mb-4">Parvez Hossain</h1>
+                    <p class="text-white">Founder & Chairman</p>
+                    <div class="flex gap-5 mt-4">
+                        <img src="img/Twiter.png" alt="">
+                        <img src="img/Instragram.png" alt="">
+                        <img src="img/Linkedin.png" alt="">
+                    </div>
+                </div>
+            </div>
+          
+        </div>
+        <!-- Fourth Section -->
+         <div class="grid grid-cols-1 lg:grid-cols-3 px-4 my-24 lg:px-40">
+            <div class="flex flex-col items-center">
+                <img src="icon/icon-5.png" alt="">
+                <h1 class="text-2xl font-bold mt-4 mb-2">FREE AND FAST DELIVERY</h1>
+                <p>Free delivery for all orders over $140</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <img src="icon/icon-6.png" alt="">
+                <h1 class="text-2xl font-bold mt-4 mb-2 text-rose-600">24/7 CUSTOMER SERVICE</h1>
+                <p>Friendly 24/7 customer support</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <img src="icon/icon-7.png" alt="">
+                <h1 class="text-2xl font-bold mt-4 mb-2">MONEY BACK GUARANTEE</h1>
+                <p>We reurn money within 30 days</p>
+            </div>
+         </div>
+    </main>
+    <footer class="bg-black py-3 gap-5 lg:py-24 px-4 lg:px-20">
+        <div class="grid grid-cols-1 lg:grid-cols-5">
+            <div class="space-y-5">
+                <h1 class="text-white text-2xl font-bold">Kuki Express</h1>
+                <h2  class="text-white font-bold">Subscribe</h2>
+                <p class="text-white">Get 10% off your first order</p>
+                <input type="text" class="text-gray-200 py-1 px-2 rounded-md" placeholder="Enter your email">
+            </div>
+            <div class="space-y-5">
+                <h1 class="text-white text-2xl">Support</h1>
+                <p class="text-white">111 Bijoy sarani, Dhaka, <br> DH 1515, Bangladesh.</p>
+                <p class="text-white">kukiexpress@gmail.com</p>
+                <p class="text-white">+88015-88888-9999</p>
+            </div>
+            <div class="space-y-5">
+                <h1 class="text-white text-2xl">Account</h1>
+                <p class="text-white">My Account</p>
+                <p class="text-white">Login / Register</p>
+                <p class="text-white">Cart</p>
+                <p class="text-white">Wishlist</p>
+                <p class="text-white">Shop</p>
+            </div>
+            <div class="space-y-5">
+                <h1 class="text-white text-2xl">Quick Link</h1>
+                <p class="text-white">Privacy Policy</p>
+                <p class="text-white">Terms Of Use</p>
+                <p class="text-white">FAQ</p>
+                <p class="text-white">Contact</p>
+            </div>
+            <div>
+                 <h1 class="text-red-600 text-2xl mb-4">Download App</h1>
+                  <p class="text-white">Save $3 with App New User Only</p>
+                  <div class="flex gap-3 mt-3">
+                    <img src="img/Qr Code.png" alt="">
+                    <div class="space-y-2">
+                        <img src="img/GooglePlay.png" alt="">
+                        <img src="img/appstore.png" alt="">
+                    </div>
+                  </div>
+                  <div class="flex gap-5 mt-5">
+                    <img src="img/facebook.png" alt="">
+                    <img src="img/Twiter.png" alt="">
+                    <img src="img/Instragram.png" alt="">
+                    <img src="img/Linkedin.png" alt="">
+                  </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
